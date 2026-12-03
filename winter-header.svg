@@ -35,8 +35,7 @@
         100% { opacity: 1; filter: url(#neon-glow); }
       }
 
-      .title { font-family: 'Segoe UI', Inter, -apple-system, sans-serif; font-weight: 800; font-size: 30px; fill: #ffffff; letter-spacing: 1.5px; }
-      .subtitle { font-family: 'Fira Code', monospace; font-size: 14px; fill: #00e5ff; letter-spacing: 3px; }
+      .title { font-family: 'Segoe UI', Inter, -apple-system, sans-serif; font-weight: 800; font-size: 32px; fill: #ffffff; letter-spacing: 1.5px; }
     </style>
   </defs>
 
@@ -80,8 +79,7 @@
   </g>
 
   
-  <text x="465" y="122" text-anchor="middle" class="title">🕷️ shprttx / python &amp; web</text>
-  <text x="465" y="154" text-anchor="middle" class="subtitle" filter="url(#neon-glow)"></text>
+  <text x="465" y="142" text-anchor="middle" class="title" filter="url(#neon-glow)">🕷️ shprttx / python &amp; web</text>
 
   
   <g class="snow s1">
