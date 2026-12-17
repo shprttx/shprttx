@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./winter-header.svg" alt="shprttx winter header" />
+  <img src="./profile-header.svg" alt="shprttx profile header" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:00e5ff,100:0f172a&height=2" alt="divider" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:ff6a00,100:000000&height=2" alt="divider" />
 </p>
 
 <div align="center">
@@ -33,11 +33,11 @@
   <img width="14" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg" height="40" alt="pycharm logo" />
   <img width="14" />
-  <img src="https://img.shields.io/badge/IDLE-0284c7?style=flat&logo=python&logoColor=white" height="40" alt="idle logo" />
+  <img src="https://img.shields.io/badge/IDLE-ff6a00?style=flat&logo=python&logoColor=000000" height="40" alt="idle logo" />
 </div>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:00e5ff,100:0f172a&height=2" alt="divider" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:ff6a00,100:000000&height=2" alt="divider" />
 </p>
 
 <p align="center">
@@ -49,5 +49,5 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,50:0284c7,100:0f172a&height=90&section=footer" alt="footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,35:c2410c,60:ff6a00,80:ff9142,100:000000&height=90&section=footer" alt="footer" />
 </p>
