@@ -1,67 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="shprttx profile header">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" role="img" aria-label="shprttx profile card">
   <title>shprttx — python &amp; web</title>
   <defs>
-    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#ff6a00" stop-opacity=".34"/>
-      <stop offset="40%" stop-color="#ff6a00" stop-opacity=".15"/>
-      <stop offset="65%" stop-color="#c2410c" stop-opacity=".06"/>
-      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="word" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="34%" stop-color="#ffffff"/>
-      <stop offset="47%" stop-color="#ffd9a0"/>
-      <stop offset="60%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#f6f2ee"/>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b0b0b"/>
+      <stop offset="1" stop-color="#050505"/>
     </linearGradient>
-    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#ff6a00" stop-opacity="0"/>
-      <stop offset="30%" stop-color="#ff9142"/>
-      <stop offset="50%" stop-color="#ffd9a0"/>
-      <stop offset="70%" stop-color="#ff9142"/>
-      <stop offset="100%" stop-color="#ff6a00" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#c2410c" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#ff6a00" stop-opacity=".55"/>
-      <stop offset="50%" stop-color="#ff9142" stop-opacity=".85"/>
-      <stop offset="75%" stop-color="#ff6a00" stop-opacity=".55"/>
-      <stop offset="100%" stop-color="#c2410c" stop-opacity="0"/>
-    </linearGradient>
-    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="1.5" fill="#ff6a00"/>
-    </pattern>
-    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="22"/>
-    </filter>
+    <style>
+      .draw { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 7s cubic-bezier(.6,0,.2,1) infinite; }
+      .g { animation-delay: .2s; }
+      .f { animation-delay: 1.4s; }
+      .dots { opacity: 0; animation: fade 7s ease 1.8s infinite; }
+      @keyframes draw {
+        0% { stroke-dashoffset: 1; }
+        45% { stroke-dashoffset: 0; }
+        72% { stroke-dashoffset: 0; }
+        100% { stroke-dashoffset: -1; }
+      }
+      @keyframes fade {
+        0%, 12% { opacity: 0; }
+        30%, 78% { opacity: 1; }
+        96%, 100% { opacity: 0; }
+      }
+      text { font-family: Consolas, 'Courier New', monospace; }
+      .serif { font-family: Georgia, 'Times New Roman', serif; }
+      .sans { font-family: 'Segoe UI', Inter, sans-serif; }
+    </style>
   </defs>
 
-  <rect width="1200" height="340" fill="#000000"/>
-  <ellipse cx="600" cy="140" rx="430" ry="110" fill="url(#halo)" filter="url(#soft)"/>
+  <rect x="1" y="1" width="998" height="258" rx="14" fill="url(#card)" stroke="rgba(255,255,255,0.09)"/>
 
-  <rect x="40" y="44" width="182" height="118" fill="url(#dots)" opacity=".16"/>
-  <rect x="978" y="44" width="182" height="118" fill="url(#dots)" opacity=".16"/>
-
-  <g fill="none" stroke="url(#wave)" stroke-width="1.4">
-    <path d="M0 236 C 100 220, 200 252, 300 236 S 500 220, 600 236 S 800 252, 900 236 S 1100 220, 1200 236" opacity=".22"/>
-    <path d="M0 252 C 100 268, 200 236, 300 252 S 500 268, 600 252 S 800 236, 900 252 S 1100 268, 1200 252" opacity=".38"/>
-    <path d="M0 268 C 100 252, 200 284, 300 268 S 500 252, 600 268 S 800 284, 900 268 S 1100 252, 1200 268" opacity=".6"/>
-    <path d="M0 284 C 100 300, 200 268, 300 284 S 500 300, 600 284 S 800 268, 900 284 S 1100 300, 1200 284" opacity=".85"/>
-    <path d="M0 300 C 100 284, 200 316, 300 300 S 500 284, 600 300 S 800 316, 900 300 S 1100 284, 1200 300" opacity=".5"/>
-    <path d="M0 316 C 100 332, 200 300, 300 316 S 500 332, 600 316 S 800 300, 900 316 S 1100 332, 1200 316" opacity=".26"/>
+  <g fill="none" stroke-linecap="round">
+    <g stroke="rgba(255,106,0,0.26)" stroke-width="1">
+      <path class="draw g" pathLength="1" d="M700 34 V226"/>
+      <path class="draw g" pathLength="1" d="M660 74 H956"/>
+      <path class="draw g" pathLength="1" d="M660 150 H956"/>
+      <path class="draw g" pathLength="1" d="M660 208 H896"/>
+      <path class="draw g" pathLength="1" d="M820 74 V226"/>
+    </g>
+    <g stroke="rgba(255,122,40,0.3)" stroke-width="1">
+      <path class="draw f" pathLength="1" d="M956 226 C 902 188, 862 148, 852 92"/>
+      <path class="draw f" pathLength="1" d="M956 226 C 890 198, 840 168, 810 120"/>
+      <path class="draw f" pathLength="1" d="M956 226 C 878 208, 818 188, 778 150"/>
+      <path class="draw f" pathLength="1" d="M956 226 C 866 218, 798 208, 748 180"/>
+    </g>
+    <g class="dots" fill="rgba(255,122,40,0.4)" stroke="none">
+      <circle cx="864" cy="40" r="1.6"/><circle cx="877" cy="40" r="1.6"/><circle cx="890" cy="40" r="1.6"/><circle cx="903" cy="40" r="1.6"/><circle cx="916" cy="40" r="1.6"/><circle cx="929" cy="40" r="1.6"/><circle cx="942" cy="40" r="1.6"/><circle cx="955" cy="40" r="1.6"/>
+      <circle cx="864" cy="52" r="1.6"/><circle cx="877" cy="52" r="1.6"/><circle cx="890" cy="52" r="1.6"/><circle cx="903" cy="52" r="1.6"/><circle cx="916" cy="52" r="1.6"/><circle cx="929" cy="52" r="1.6"/><circle cx="942" cy="52" r="1.6"/><circle cx="955" cy="52" r="1.6"/>
+      <circle cx="864" cy="64" r="1.6"/><circle cx="877" cy="64" r="1.6"/><circle cx="890" cy="64" r="1.6"/><circle cx="903" cy="64" r="1.6"/><circle cx="916" cy="64" r="1.6"/><circle cx="929" cy="64" r="1.6"/><circle cx="942" cy="64" r="1.6"/><circle cx="955" cy="64" r="1.6"/>
+    </g>
   </g>
 
-  <g stroke="#ff6a00" stroke-opacity=".55" stroke-width="1.5" fill="none">
-    <path d="M28 28 h26 M28 28 v26"/>
-    <path d="M1172 28 h-26 M1172 28 v26"/>
-    <path d="M28 312 h26 M28 312 v-26"/>
-    <path d="M1172 312 h-26 M1172 312 v-26"/>
-  </g>
+  <rect x="48" y="50" width="132" height="24" rx="12" fill="rgba(53,208,127,0.05)" stroke="rgba(53,208,127,0.3)"/>
+  <circle cx="64" cy="62" r="3" fill="rgba(53,208,127,0.5)">
+    <animate attributeName="r" values="3;9" dur="2.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.5;0" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="64" cy="62" r="3" fill="#35d07f"/>
+  <text x="76" y="66" font-size="10" letter-spacing="2" fill="#35d07f">OPEN SOURCE</text>
 
-  <text x="64" y="46" font-family="Consolas, 'Courier New', monospace" font-size="10" letter-spacing="2" fill="#5e5952">github.com/shprttx</text>
-  <text x="1136" y="46" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="10" letter-spacing="2" fill="#5e5952">python &amp; web</text>
-
-  <text x="608" y="150" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="92" font-weight="400" letter-spacing="10" fill="url(#word)">shprttx</text>
-  <rect x="380" y="176" width="440" height="1.6" fill="url(#rule)"/>
-  <text x="600" y="208" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="5" fill="#948f8a">DEVELOPER · WINDOWS UTILITIES · OPEN SOURCE</text>
+  <text x="48" y="128" class="serif" font-size="40" fill="#f6f2ee">shprttx<tspan fill="#ff9142"> / python &amp; web</tspan></text>
+  <text x="48" y="158" class="sans" font-size="13" fill="#948f8a">Разработчик сетевых утилит под Windows и небольших веб-инструментов.</text>
+  <text x="48" y="196" font-size="10" letter-spacing="2" fill="#5e5952">WINDOWS · БЕСПЛАТНО · OPEN SOURCE</text>
 </svg>
