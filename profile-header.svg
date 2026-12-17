@@ -1,64 +1,121 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" role="img" aria-label="shprttx profile card">
-  <title>shprttx — python &amp; web</title>
+<svg width="850" height="240" viewBox="0 0 850 240" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#0b0b0b"/>
-      <stop offset="1" stop-color="#050505"/>
+    <radialGradient id="bg-glow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#1a0a00" />
+      <stop offset="100%" stop-color="#000000" />
+    </radialGradient>
+    <linearGradient id="word-sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f6f2ee" />
+      <stop offset="40%" stop-color="#f6f2ee" />
+      <stop offset="50%" stop-color="#ffd9a0" />
+      <stop offset="60%" stop-color="#f6f2ee" />
+      <stop offset="100%" stop-color="#948f8a" />
     </linearGradient>
+    <filter id="neon-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
     <style>
-      .draw { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 7s cubic-bezier(.6,0,.2,1) infinite; }
-      .g { animation-delay: .2s; }
-      .f { animation-delay: 1.4s; }
-      .dots { opacity: 0; animation: fade 7s ease 1.8s infinite; }
-      @keyframes draw {
-        0% { stroke-dashoffset: 1; }
-        45% { stroke-dashoffset: 0; }
-        72% { stroke-dashoffset: 0; }
-        100% { stroke-dashoffset: -1; }
+      .spark { fill: #ff9142; opacity: 0.9; animation: fall linear infinite; }
+      .s1 { animation-duration: 6s; animation-delay: 0s; }
+      .s2 { animation-duration: 8s; animation-delay: -2s; }
+      .s3 { animation-duration: 5s; animation-delay: -4s; }
+      .s4 { animation-duration: 9s; animation-delay: -1s; }
+      
+      @keyframes fall {
+        0% { transform: translateY(-20px); opacity: 0; }
+        20% { opacity: 0.9; }
+        80% { opacity: 0.9; }
+        100% { transform: translateY(250px); opacity: 0; }
       }
-      @keyframes fade {
-        0%, 12% { opacity: 0; }
-        30%, 78% { opacity: 1; }
-        96%, 100% { opacity: 0; }
+
+      .bulb-ember { fill: #ff6a00; animation: blink 1.8s infinite alternate; }
+      .bulb-flame { fill: #ff9142; animation: blink 2.2s infinite alternate-reverse; }
+      .bulb-amber { fill: #ffb347; animation: blink 2.5s infinite alternate; }
+
+      @keyframes blink {
+        0% { opacity: 0.3; filter: none; }
+        100% { opacity: 1; filter: url(#neon-glow); }
       }
-      text { font-family: Consolas, 'Courier New', monospace; }
-      .serif { font-family: Georgia, 'Times New Roman', serif; }
-      .sans { font-family: 'Segoe UI', Inter, sans-serif; }
+
+      .title-serif { font-family: Georgia, 'Cormorant Garamond', 'Times New Roman', serif; font-weight: 400; font-size: 42px; fill: url(#word-sheen); letter-spacing: 4px; }
+      .title-mono { font-family: Consolas, 'Courier New', monospace; font-size: 10px; fill: #948f8a; letter-spacing: 3px; }
     </style>
   </defs>
 
-  <rect x="1" y="1" width="998" height="258" rx="14" fill="url(#card)" stroke="rgba(255,255,255,0.09)"/>
+  <!-- background -->
+  <rect width="850" height="240" rx="14" fill="url(#bg-glow)" stroke="#331a0a" stroke-width="1.5" />
 
-  <g fill="none" stroke-linecap="round">
-    <g stroke="rgba(255,106,0,0.26)" stroke-width="1">
-      <path class="draw g" pathLength="1" d="M700 34 V226"/>
-      <path class="draw g" pathLength="1" d="M660 74 H956"/>
-      <path class="draw g" pathLength="1" d="M660 150 H956"/>
-      <path class="draw g" pathLength="1" d="M660 208 H896"/>
-      <path class="draw g" pathLength="1" d="M820 74 V226"/>
-    </g>
-    <g stroke="rgba(255,122,40,0.3)" stroke-width="1">
-      <path class="draw f" pathLength="1" d="M956 226 C 902 188, 862 148, 852 92"/>
-      <path class="draw f" pathLength="1" d="M956 226 C 890 198, 840 168, 810 120"/>
-      <path class="draw f" pathLength="1" d="M956 226 C 878 208, 818 188, 778 150"/>
-      <path class="draw f" pathLength="1" d="M956 226 C 866 218, 798 208, 748 180"/>
-    </g>
-    <g class="dots" fill="rgba(255,122,40,0.4)" stroke="none">
-      <circle cx="864" cy="40" r="1.6"/><circle cx="877" cy="40" r="1.6"/><circle cx="890" cy="40" r="1.6"/><circle cx="903" cy="40" r="1.6"/><circle cx="916" cy="40" r="1.6"/><circle cx="929" cy="40" r="1.6"/><circle cx="942" cy="40" r="1.6"/><circle cx="955" cy="40" r="1.6"/>
-      <circle cx="864" cy="52" r="1.6"/><circle cx="877" cy="52" r="1.6"/><circle cx="890" cy="52" r="1.6"/><circle cx="903" cy="52" r="1.6"/><circle cx="916" cy="52" r="1.6"/><circle cx="929" cy="52" r="1.6"/><circle cx="942" cy="52" r="1.6"/><circle cx="955" cy="52" r="1.6"/>
-      <circle cx="864" cy="64" r="1.6"/><circle cx="877" cy="64" r="1.6"/><circle cx="890" cy="64" r="1.6"/><circle cx="903" cy="64" r="1.6"/><circle cx="916" cy="64" r="1.6"/><circle cx="929" cy="64" r="1.6"/><circle cx="942" cy="64" r="1.6"/><circle cx="955" cy="64" r="1.6"/>
-    </g>
+  <!-- wire -->
+  <path d="M 0,15 Q 140,55 280,20 T 560,20 T 850,15" fill="none" stroke="#4a2a14" stroke-width="2" />
+
+  <!-- bulbs on wire -->
+  <circle cx="70" cy="31" r="4.5" class="bulb-ember" />
+  <circle cx="140" cy="36" r="4.5" class="bulb-flame" />
+  <circle cx="210" cy="31" r="4.5" class="bulb-amber" />
+  <circle cx="280" cy="20" r="4.5" class="bulb-ember" />
+  <circle cx="350" cy="10" r="4.5" class="bulb-flame" />
+  <circle cx="420" cy="8" r="4.5" class="bulb-amber" />
+  <circle cx="490" cy="12" r="4.5" class="bulb-ember" />
+  <circle cx="560" cy="20" r="4.5" class="bulb-flame" />
+  <circle cx="630" cy="30" r="4.5" class="bulb-amber" />
+  <circle cx="700" cy="33" r="4.5" class="bulb-ember" />
+  <circle cx="770" cy="26" r="4.5" class="bulb-flame" />
+
+  <!-- tree -->
+  <g transform="translate(80, 75)">
+    <!-- trunk -->
+    <rect x="33" y="105" width="14" height="18" rx="2" fill="#3a2a1c" />
+    <!-- layers -->
+    <polygon points="40,12 12,52 68,52" fill="#c2410c" />
+    <polygon points="40,35 6,80 74,80" fill="#a1330a" />
+    <polygon points="40,60 0,108 80,108" fill="#7a2508" />
+    <!-- star -->
+    <polygon points="40,0 43,8 51,8 45,13 47,21 40,16 33,21 35,13 29,8 37,8" fill="#ff9142" filter="url(#neon-glow)" />
+    <!-- bulbs on tree -->
+    <circle cx="32" cy="42" r="3" class="bulb-flame" />
+    <circle cx="50" cy="46" r="3" class="bulb-amber" />
+    <circle cx="25" cy="72" r="3.5" class="bulb-ember" />
+    <circle cx="52" cy="68" r="3" class="bulb-flame" />
+    <circle cx="38" cy="92" r="3.5" class="bulb-amber" />
+    <circle cx="20" cy="98" r="3" class="bulb-ember" />
+    <circle cx="60" cy="96" r="3" class="bulb-flame" />
   </g>
 
-  <rect x="48" y="50" width="132" height="24" rx="12" fill="rgba(53,208,127,0.05)" stroke="rgba(53,208,127,0.3)"/>
-  <circle cx="64" cy="62" r="3" fill="rgba(53,208,127,0.5)">
-    <animate attributeName="r" values="3;9" dur="2.4s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.5;0" dur="2.4s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="64" cy="62" r="3" fill="#35d07f"/>
-  <text x="76" y="66" font-size="10" letter-spacing="2" fill="#35d07f">OPEN SOURCE</text>
+  <!-- title -->
+  <text x="530" y="130" text-anchor="middle" class="title-serif">shprttx</text>
+  <text x="530" y="160" text-anchor="middle" class="title-mono">PYTHON · WINDOWS · OPEN SOURCE</text>
 
-  <text x="48" y="128" class="serif" font-size="40" fill="#f6f2ee">shprttx<tspan fill="#ff9142"> / python &amp; web</tspan></text>
-  <text x="48" y="158" class="sans" font-size="13" fill="#948f8a">Разработчик сетевых утилит под Windows и небольших веб-инструментов.</text>
-  <text x="48" y="196" font-size="10" letter-spacing="2" fill="#5e5952">WINDOWS · БЕСПЛАТНО · OPEN SOURCE</text>
+  <!-- corner ticks (Proximity style) -->
+  <g stroke="#ff6a00" stroke-opacity="0.55" stroke-width="1.5" fill="none">
+    <path d="M18 18 h18 M18 18 v18"/>
+    <path d="M832 18 h-18 M832 18 v18"/>
+    <path d="M18 222 h18 M18 222 v-18"/>
+    <path d="M832 222 h-18 M832 222 v-18"/>
+  </g>
+
+  <!-- sparks -->
+  <g class="spark s1">
+    <circle cx="50" cy="0" r="2" /><circle cx="180" cy="-40" r="3" /><circle cx="310" cy="-10" r="2.5" />
+    <circle cx="450" cy="-60" r="2" /><circle cx="600" cy="-20" r="3" /><circle cx="740" cy="-50" r="2" />
+    <circle cx="810" cy="-15" r="2.5" />
+  </g>
+  
+  <g class="spark s2">
+    <circle cx="110" cy="-30" r="2.5" /><circle cx="240" cy="-70" r="2" /><circle cx="390" cy="-25" r="3" />
+    <circle cx="520" cy="-80" r="2.5" /><circle cx="670" cy="-10" r="2" /><circle cx="790" cy="-45" r="3" />
+  </g>
+  
+  <g class="spark s3">
+    <circle cx="30" cy="-50" r="1.5" /><circle cx="150" cy="-15" r="2" /><circle cx="290" cy="-65" r="1.5" />
+    <circle cx="480" cy="-35" r="2" /><circle cx="640" cy="-75" r="1.5" /><circle cx="720" cy="-20" r="2" />
+  </g>
+  
+  <g class="spark s4">
+    <circle cx="95" cy="-85" r="2" /><circle cx="215" cy="-20" r="2.5" /><circle cx="355" cy="-55" r="1.5" />
+    <circle cx="565" cy="-40" r="2.5" /><circle cx="695" cy="-90" r="2" /><circle cx="830" cy="-30" r="1.5" />
+  </g>
 </svg>
