@@ -1,4 +1,4 @@
-<!-- Live pet stage -->
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./dist/pet.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./dist/pet-light.svg" />
@@ -11,7 +11,6 @@
 
 <br/>
 
-<!-- Stack (left-aligned, icons preserved) -->
 <p align="left">
   <img src="https://skillicons.dev/icons?i=py,html,css,windows,git,githubactions,cloudflare,vscode&perline=10" height="40" alt="stack icons" />
   <img width="12" />
@@ -22,7 +21,7 @@
 
 <br/>
 
-<!-- Contribution snake -->
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shprttx/shprttx/refs/heads/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shprttx/shprttx/refs/heads/output/github-contribution-grid-snake.svg" />
