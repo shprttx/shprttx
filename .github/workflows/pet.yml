@@ -1,0 +1,22 @@
+name: Update GitHub Pet
+
+on:
+  schedule:
+    - cron: "0 */4 * * *" # 4 hours
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-pet:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate YourTomo SVG
+        uses: prsdx/yourtomo@main
+        with:
+          username: shprttx
+          timezone: "America/New_York"
+          token: ${{ secrets.GITHUB_TOKEN }}
